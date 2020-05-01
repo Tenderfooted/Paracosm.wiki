@@ -14,5 +14,5 @@ Should the player need to access any settings within the first five minutes, the
 **Option 1** – Start game<br/>
 The Start button leads to a load and save menu where the player can choose to either start a new game or load into a previous save file. At this time in production there should be no more than three slots to save or load into. This may be the more viable option upfront.
 **Option 2** – New Game<br/>
-When the player presses the New Game button, they are launched straight into the game itself and the options of save, load, and settings won’t be accessible until a later point. 
-Gameplay
+When the player presses the New Game button, they are launched straight into the game itself and the options of save, load, and settings won’t be accessible until a later point. <br/><br/>
+**Gameplay**
