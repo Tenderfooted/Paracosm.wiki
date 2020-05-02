@@ -12,7 +12,8 @@ Should the player need to access any settings within the first five minutes, the
 •	Rebind keys<br/><br/>
 **Start game/New Game**<br/>
 **Option 1** – Start game<br/>
-The Start button leads to a load and save menu where the player can choose to either start a new game or load into a previous save file. At this time in production there should be no more than three slots to save or load into. This may be the more viable option upfront.
+The Start button leads to a load and save menu where the player can choose to either start a new game or load into a previous save file. At this time in production there should be no more than three slots to save or load into. This may be the more viable option upfront, as the player is introduced upfront to the style of the game instead of made to wait through an unskippable story feature.
 **Option 2** – New Game<br/>
 When the player presses the New Game button, they are launched straight into the game itself and the options of save, load, and settings won’t be accessible until a later point. <br/><br/>
-**Gameplay**
+**Gameplay**<br/>
+As the game starts there’s a short story montage or video, probably only one or two minutes long that gives the player any vital set up information they need to be immersed in the world of Paracosm. This is followed by a brief tutorial level that familiarizes the player with the games style, story, controls, and combat. The player should be presented with a simplified version of the games systems and challenges in order to prepare them for the rest of the game, as well as drop enough story breadcrumbs to keep them invested in the narrative of Paracosm. The player is introduced to key mechanics such as the Knight’s Light and the environment of the Dream World and how those elements mesh with the personality and overall story arch of the main character. This is a crucial time for the player to become attached to the main character and want to root for them through the game.
