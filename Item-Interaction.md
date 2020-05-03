@@ -1,1 +1,3 @@
-Items will be either given to the player on completing requests from NPC's or picked up from battles. The core items we've discussed are mana and health potions. Each taking up an inventory slot & are stackable.
+* Items will be either given to the player on completing requests from NPC's or picked up from battles. The core items we've discussed are mana and health potions. Each taking up an inventory slot & are stackable.
+
+* Depending on the player's equipped weapon will determine the skills available for battling with. Therefore if the player has a spare weapon they don't intend to use - make it a usable item (within the inventory) when the player selects it.
