@@ -1,1 +1,1 @@
-TBA
+The player will move with their arrow keys (or W, A, S, D). Once in combat mode, the player may not move but only attack by choosing an ability with the Q, W, E, R keys.
