@@ -1,0 +1,1 @@
+![FridayMeeting_03042020](https://user-images.githubusercontent.com/53925365/80911987-8379bf80-8d6c-11ea-8580-d90d90c2a98d.jpg)
