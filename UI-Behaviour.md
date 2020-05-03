@@ -1,1 +1,1 @@
-TBA
+There will be friendly UI who you may talk with and receive quests from. You view what they're asking of you from a textbox on the bottom of the player's screen. You click through it to proceed.
