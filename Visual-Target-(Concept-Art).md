@@ -2,6 +2,8 @@
 This is a link to all the concept art created for Paracosm so far.<br />
 
 https://drive.google.com/drive/folders/1Dg0aP3byBnYJzZgONLbQZbEnbQ_HfjW8?usp=sharing<br /><br />
+(all images were worked on by all group members)
+
 
 **Visual Target**<br /><br />
 
